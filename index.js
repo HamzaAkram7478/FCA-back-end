@@ -5,7 +5,7 @@ const os = require('os');
 const { Pool } = require('pg');
 
 const app = express();
-app.use(cors());
+app.use(cors({ origin: 'https://black-sky-0df43e31e.3.azurestaticapps.net' }));
 app.use(express.json());
 
 const pool = new Pool({ connectionString: process.env.DATABASE_URL });
